@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "CuntE-mail",
+    "version": "1.0",
+    "description": "My cuntE-mail",
+    "permission": ["activeTab", "scripting"],
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ],
+    "web_accessible_resources": [
+    {
+        "resources": ["glitter2.gif", "hehe.mp3", "PerfectoCalligraphy.ttf"],
+        "matches": ["<all_urls>"]
+    }
+    ]
+
+}
